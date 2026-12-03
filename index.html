@@ -33,7 +33,7 @@ const flowers=[];
  .forEach((f,i)=>flowers.push({x:f[0],y:f[1],r:f[2],col:pal[i%pal.length],ph:i*0.9}));
 const stars=Array.from({length:45},()=>({x:Math.random()*cols|0,y:Math.random()*55|0,ph:Math.random()*6}));
 const hearts=Array.from({length:5},(_,i)=>({x:8+i*18,ph:i*2.1}));
-const msg="A little bouquet just for you ♡";
+const msg="Noot Noot ♡";
 
 function ell(x,y,rx,ry,col){g.fillStyle=col;g.beginPath();g.ellipse(x,y,rx,ry,0,0,7);g.fill();}
 function draw(t){
